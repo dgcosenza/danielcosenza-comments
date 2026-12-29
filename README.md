@@ -20,4 +20,4 @@ Please report security concerns privately via [GitHub Security Advisories](https
 
 ## License
 
-Licensed under the [MIT License](https://github.com/dgcosenza/danielcosenza-comments/blob/main/LICENSE) — copyright **Daniel G. Cosenza from FNX Labs**.
+Licensed under the [MIT License](https://github.com/dgcosenza/danielcosenza-comments/blob/main/LICENSE) - copyright **Daniel G. Cosenza from FNX Labs**.
