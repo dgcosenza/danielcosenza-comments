@@ -5,13 +5,13 @@
 [![Powered by giscus](https://img.shields.io/badge/comments-giscus-2da44e?logo=github&logoColor=white)](https://giscus.app/)
 [![Last Commit](https://img.shields.io/github/last-commit/dgcosenza/danielcosenza-comments?logo=github)](https://github.com/dgcosenza/danielcosenza-comments/commits/main)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue?logo=opensourceinitiative&logoColor=white)](https://github.com/dgcosenza/danielcosenza-comments/blob/main/LICENSE)
-[![Website](https://img.shields.io/badge/website-danielcosenza.com-0b1020)](https://danielcosenza.com/)
+[![Website](https://img.shields.io/badge/website-news.fnxlabs.net.ar-0b1020)](https://news.fnxlabs.net.ar/)
 
-Public GitHub Discussions repository powering [giscus](https://giscus.app/) reader comments for [danielcosenza.com](https://danielcosenza.com/), maintained by **Daniel G. Cosenza from FNX Labs**.
+Public GitHub Discussions repository powering reader discussions for [news.fnxlabs.net.ar](https://news.fnxlabs.net.ar/), maintained by **Daniel G. Cosenza from FNX Labs**.
 
 ## Purpose
 
-- Hosts public comment threads backed by GitHub Discussions for articles published on `danielcosenza.com`.
+- Hosts public discussion threads backed by GitHub Discussions for articles published on `news.fnxlabs.net.ar`.
 - Automated weekly and push/PR security checks (`.github/workflows/security.yml`) enforce commit-SHA action pinning, full-history Gitleaks secret scanning, and Zizmor workflow auditing.
 
 ## Security
