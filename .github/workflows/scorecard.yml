@@ -1,0 +1,24 @@
+name: OpenSSF Scorecard
+
+on:
+  branch_protection_rule:
+  schedule:
+    - cron: "25 6 * * 1"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: scorecard-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  analysis:
+    permissions:
+      security-events: write # Upload Scorecard SARIF to GitHub Code Scanning
+      id-token: write # Authenticate OIDC token for OpenSSF Scorecard public result publishing
+      contents: read
+      actions: read # Allow Scorecard to inspect workflow run metadata
+    uses: dgcosenza/.github/.github/workflows/fnx-scorecard.yml@60cf63fd8ebc099c3b33615e62982b99ec14e46e
